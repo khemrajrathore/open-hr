@@ -1,4 +1,4 @@
-# Open HR Solution
+# Open HR Solution 
 
 A full-stack HR application built with Next.js App Router. UI and server-side business logic live in one deployable app.
 
